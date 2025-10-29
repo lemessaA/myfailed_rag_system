@@ -1,0 +1,143 @@
+# Maven
+target/
+
+# IDEs and editors
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+########################################
+# Python caches and bytecode
+########################################
+__pycache__/
+*.py[cod]
+*$py.class
+
+########################################
+# Virtual environments
+########################################
+.venv/
+venv/
+env/
+ENV/
+
+########################################
+# Packaging / build artifacts
+########################################
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+########################################
+# Logs, coverage, and test artifacts
+########################################
+logs/
+*.log
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+########################################
+# Type checking / lint caches
+########################################
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+
+########################################
+# IDE / Editor settings
+########################################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+########################################
+# OS files
+########################################
+.DS_Store
+Thumbs.db
+
+########################################
+# Environment variables and secrets
+########################################
+.env
+.env.*
+*.env
+*.env.*
+.secrets/
+secret*.json
+credentials*.json
+
+########################################
+# Data and ML artifacts (tune to your project)
+########################################
+data/
+datasets/
+checkpoints/
+outputs/
+artifacts/
+mlruns/
+wandb/
+
+########################################
+# FastAPI / ASGI related
+########################################
+uvicorn*.log
+
+########################################
+# Notebooks
+########################################
+.ipynb_checkpoints/
+
+########################################
+# Generic caches
+########################################
+.cache/
+__pypackages__/
+
+########################################
+# Static site build (mkdocs, etc.)
+########################################
+site/
+
+########################################
+# Local databases
+########################################
+*.db
+*.sqlite
+*.sqlite3
+
+########################################
+# Vector DB / Chroma local stores (adjust if needed)
+########################################
+chroma/
+chroma_db/
+vectorstore/
+db/
+
+########################################
+# Optional: frontend tooling (if present)
+########################################
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+

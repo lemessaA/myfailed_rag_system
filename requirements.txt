@@ -1,0 +1,127 @@
+annotated-types==0.7.0  # Extra typing helpers used by Pydantic v2
+anyio==4.10.0  # Async compatibility layer for asyncio/trio/curio
+asgiref==3.9.1  # ASGI utilities and reference implementation
+attrs==25.3.0  # Lightweight class utilities (like dataclasses)
+backoff==2.2.1  # Retry utilities with exponential backoff
+bcrypt==4.3.0  # Password hashing
+build==1.3.0  # PEP 517 build frontend for packaging projects
+cachetools==5.5.2  # Caching utilities (LRU/TTL)
+certifi==2025.8.3  # CA certificates bundle for HTTPS
+charset-normalizer==3.4.3  # Encoding detection for text
+chromadb==1.0.12  # Vector database client (embeddings storage/query)
+click==8.2.1  # CLI building toolkit
+coloredlogs==15.0.1  # Colorized logging output
+distro==1.9.0  # Detect Linux distribution info
+durationpy==0.10  # Parse duration strings (e.g., "1h30m")
+fastapi==0.115.9  # High-performance web API framework
+filelock==3.19.1  # Cross-platform file-based locks
+filetype==1.2.0  # Guess file types by magic numbers
+flatbuffers==25.2.10  # FlatBuffers serialization library
+fsspec==2025.9.0  # Filesystem abstraction layer (local/cloud)
+google-ai-generativelanguage==0.6.18  # Google Generative Language (Gemini) API client
+google-api-core==2.25.1  # Core helpers for Google APIs
+google-auth==2.40.3  # Google authentication (OAuth2/service accounts)
+googleapis-common-protos==1.70.0  # Common protobuf types for Google APIs
+groq==0.31.1  # Groq LLM API client
+grpcio==1.74.0  # gRPC framework
+grpcio-status==1.74.0  # gRPC status/error helpers
+h11==0.16.0  # Pure-Python HTTP/1.1 protocol
+hf-xet==1.1.9  # XetHub integration helpers for Hugging Face data
+httpcore==1.0.9  # Low-level HTTP transport for httpx
+httptools==0.6.4  # High-performance HTTP parser (uvicorn)
+httpx==0.28.1  # HTTP client with async support
+huggingface-hub==0.34.4  # Client for Hugging Face model/dataset hub
+humanfriendly==10.0  # Human-readable formatting for sizes/times
+idna==3.10  # Internationalized domain names support
+importlib_metadata==8.7.0  # Backport of importlib.metadata (Py<3.10)
+importlib_resources==6.5.2  # Backport of importlib.resources (Py<3.9)
+Jinja2==3.1.6  # Templating engine (used by FastAPI/docs)
+jiter==0.10.0  # Streaming/iterable JSON utilities (used by AI SDKs)
+joblib==1.5.2  # Caching and simple parallelism (sklearn)
+jsonpatch==1.33  # Apply JSON Patch (RFC 6902)
+jsonpointer==3.0.0  # JSON Pointer (RFC 6901)
+jsonschema==4.25.1  # Validate data with JSON Schema
+jsonschema-specifications==2025.9.1  # Canonical JSON Schema specs package
+kubernetes==33.1.0  # Kubernetes Python client
+langchain==0.3.27  # Framework for building LLM apps
+langchain-core==0.4.0  # Core primitives used by LangChain
+langchain-google-genai==2.1.10  # LangChain integration for Google GenAI
+langchain-groq==0.3.8  # LangChain integration for Groq
+langchain-openai==0.3.33  # LangChain integration for OpenAI
+langchain-text-splitters==0.3.11  # Utilities to split text for chunking
+langsmith==0.4.27  # LangChain tracing/observability platform client
+markdown-it-py==4.0.0  # Markdown parser
+MarkupSafe==3.0.2  # Safe string handling for templating (Jinja2)
+mdurl==0.1.2  # URL utilities for Markdown parsing
+mmh3==5.2.0  # MurmurHash3 hashing (e.g., for sharding)
+mpmath==1.3.0  # Arbitrary-precision math (used by sympy)
+networkx==3.5  # Graph algorithms library
+markdown-it-py==4.0.0   # Fundamental numerical arrays and math
+oauthlib==3.3.1  # OAuth client utilities
+onnxruntime==1.22.1  # Run ONNX models in Python
+openai==1.107.1  # OpenAI API client
+opentelemetry-api==1.36.0  # OpenTelemetry API for tracing/metrics
+opentelemetry-exporter-otlp-proto-common==1.36.0  # OTLP exporter common bits
+opentelemetry-exporter-otlp-proto-grpc==1.36.0  # OTLP gRPC exporter
+opentelemetry-instrumentation==0.57b0  # Auto-instrumentation framework
+opentelemetry-instrumentation-asgi==0.57b0  # ASGI instrumentation
+opentelemetry-instrumentation-fastapi==0.57b0  # FastAPI instrumentation
+opentelemetry-proto==1.36.0  # Protobuf messages for OpenTelemetry
+opentelemetry-sdk==1.36.0  # OpenTelemetry SDK
+opentelemetry-semantic-conventions==0.57b0  # Standard tracing attribute names
+opentelemetry-util-http==0.57b0  # HTTP helpers for telemetry
+orjson==3.11.3  # Ultra-fast JSON parsing/serialization
+overrides==7.7.0  # Typing helpers for method overrides
+packaging==25.0  # Version and spec parsing utilities
+pillow==11.3.0  # Imaging library (PIL fork)
+posthog==5.4.0  # Product analytics client (event capture)
+proto-plus==1.26.1  # Pythonic wrappers for protobuf
+protobuf==6.32.0  # Protocol Buffers serialization
+pyasn1==0.6.1  # ASN.1 data types
+pyasn1_modules==0.4.2  # ASN.1 modules (RFCs) for pyasn1
+pybase64==1.4.2  # Fast Base64 encode/decode
+pydantic==2.11.7  # Data validation and settings (v2)
+pydantic_core==2.33.2  # Core validation engine for Pydantic v2
+Pygments==2.19.2  # Syntax highlighting
+PyPika==0.48.9  # SQL query builder (used by ChromaDB)
+pyproject_hooks==1.2.0  # Build hooks interface (PEP 517)
+python-dateutil==2.9.0.post0  # Date/time utilities (tz parsing)
+python-dotenv==1.1.1  # Load environment variables from .env
+PyYAML==6.0.2  # YAML parser/emitter
+referencing==0.36.2  # JSON Schema $ref resolution
+regex==2025.9.1  # Enhanced regular expressions module
+requests==2.32.5  # Popular HTTP client
+requests-oauthlib==2.0.0  # OAuth support for requests
+requests-toolbelt==1.0.0  # Extra utilities for requests
+rich==14.1.0  # Rich text/formatting for terminal output
+rpds-py==0.27.1  # Persistent/immutable data structures (jsonschema)
+rsa==4.9.1  # RSA cryptography
+safetensors==0.6.2  # Safe/fast tensor serialization (HF)
+scikit-learn==1.7.2  # Machine learning algorithms
+scipy==1.16.1  # Scientific computing library
+sentence-transformers==5.1.0  # Pretrained embedding models (semantic search)
+setuptools==80.9.0  # Packaging/build utilities
+shellingham==1.5.4  # Detect current shell (used by Typer/CLI)
+six==1.17.0  # Py2/3 compatibility helpers (transitive dep)
+sniffio==1.3.1  # Detect current async library in use
+SQLAlchemy==2.0.43  # SQL toolkit and ORM
+starlette==0.45.3  # ASGI toolkit used by FastAPI
+sympy==1.14.0  # Symbolic mathematics
+tenacity==9.1.2  # Robust retrying with flexible rules
+threadpoolctl==3.6.0  # Control threadpools for NumPy/BLAS
+tiktoken==0.11.0  # Fast tokenizers for OpenAI models
+tokenizers==0.22.0  # Hugging Face fast tokenizers (Rust-backed)
+torch==2.8.0  # PyTorch tensor and deep learning library
+tqdm==4.67.1  # Progress bars for loops
+transformers==4.56.1  # Hugging Face Transformers models/pipelines
+typer==0.17.4  # CLI apps builder (Click-based)
+typing-inspection==0.4.1  # Utilities to inspect typing annotations
+typing_extensions==4.15.0  # Backported typing features
+urllib3==2.5.0  # Low-level HTTP library used by requests
+uvicorn==0.35.0  # ASGI web server for FastAPI
+watchfiles==1.1.0  # Watch files for changes (auto-reload)
+websocket-client==1.8.0  # WebSocket client (sync)
+websockets==15.0.1  # WebSocket library (async)
+wrapt==1.17.3  # Function wrappers/decorators utilities
+zipp==3.23.0  # Backport of zipfile.Path for older Pythons
+zstandard==0.24.0  # Zstandard compression/decompression
